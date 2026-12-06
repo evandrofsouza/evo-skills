@@ -1,0 +1,51 @@
+{
+  "package_revision": "2.1",
+  "base_id": "EVO-001",
+  "base_version": "2.0",
+  "style": "3D Clay / Vinyl",
+  "material": "matte_soft",
+  "primary_color": "#FF7A00",
+  "proportions": {
+    "height": 1,
+    "width": 0.82,
+    "arm": {
+      "height": 0.16,
+      "thickness_relative_to_width": 0.22
+    },
+    "leg": {
+      "height": 0.12,
+      "width_relative_to_width": 0.28
+    },
+    "foot": {
+      "height": 0.1,
+      "width_relative_to_width": 0.3
+    }
+  },
+  "profiles": {
+    "editorial": {
+      "reference": [
+        "references/creator-editorial.png",
+        "references/editorial-example.png"
+      ],
+      "mustache": true,
+      "goatee": true,
+      "accessories": "optional"
+    },
+    "base": {
+      "reference": "references/base-evo-001.png",
+      "mouth": false,
+      "nose": false,
+      "mustache": false,
+      "goatee": false
+    },
+    "agents_minimal": {
+      "id": "EVO-AGT-001",
+      "version": "1.0",
+      "reference": "references/agents-minimal.png",
+      "mouth": false,
+      "nose": false,
+      "mustache": false,
+      "goatee": false
+    }
+  }
+}
